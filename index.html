@@ -425,6 +425,35 @@
       font-size: 0.95rem;
     }
 
+    /* ========== Workshops ========== */
+    .workshop-meta {
+      color: var(--cyan-light);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .workshop-cta {
+      margin-top: 20px;
+      display: inline-block;
+    }
+
+    .why-title {
+      text-align: center;
+      font-size: 1.35rem;
+      margin: 56px 0 24px;
+    }
+
+    .workshops-signup {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .workshops-signup p {
+      color: var(--gray-400);
+      margin-bottom: 16px;
+    }
+
     /* ========== Projects ========== */
     .projects-bg {
       background: var(--bg-main);
@@ -694,6 +723,7 @@
         <ul class="nav-links" id="navLinks">
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#workshops">Workshops</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -709,7 +739,7 @@
         <p class="hero-sub">Decades of hands-on experience with cPanel, hosting infrastructure, and AI implementation. No hype, no buzzwords &mdash; just practical guidance that works.</p>
         <div class="hero-buttons">
           <a href="#contact" class="btn btn-primary">Book a Discovery Call</a>
-          <a href="#about" class="btn btn-secondary">Learn More</a>
+          <a href="#workshops" class="btn btn-secondary">AI Workshops</a>
         </div>
       </div>
     </section>
@@ -786,8 +816,83 @@
       </div>
     </section>
 
+    <!-- ========== Workshops ========== -->
+    <section id="workshops" class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">AI Workshops in Sarasota</h2>
+        <p class="section-subtitle">Hands-on AI training from someone who runs his own business on AI every day. Small groups, real tasks, no hype.</p>
+        <div class="services-grid">
+
+          <div class="card service-card">
+            <h3>Lunch &rsquo;n Learn: Put AI to Work in Your Business</h3>
+            <p class="workshop-meta">Free talk for your group</p>
+            <ul>
+              <li>A one-hour talk for chambers, associations and business groups</li>
+              <li>Live demos tailored to your members&rsquo; industry</li>
+              <li>What AI can do for a small business today, and what it can&rsquo;t</li>
+              <li>No cost to the host group</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary workshop-cta">Invite me to speak</a>
+          </div>
+
+          <div class="card service-card">
+            <h3>Hands-On Workshop: Build Your First AI Assistant</h3>
+            <p class="workshop-meta">3 hours &middot; up to 10 people &middot; $129</p>
+            <ul>
+              <li>Bring your laptop and a task you do every week</li>
+              <li>Leave with a working AI assistant that handles it</li>
+              <li>Learn the &ldquo;check before you send&rdquo; habit</li>
+              <li>Take home a one-page AI policy for your staff</li>
+            </ul>
+            <a href="mailto:workshops@aspireconsultingpartners.com?subject=Notify%20me%20about%20the%20next%20AI%20workshop" class="btn btn-primary workshop-cta">Get the next date</a>
+          </div>
+
+          <div class="card service-card">
+            <h3>Small-Group Cohort &amp; 1:1 Coaching</h3>
+            <p class="workshop-meta">4-week cohort $495 &middot; coaching $125/hour</p>
+            <ul>
+              <li>Four weekly sessions plus office hours</li>
+              <li>Hand off 3 or 4 of your real tasks to AI</li>
+              <li>One-on-one help built around your business</li>
+              <li>Private sessions for your team on request</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary workshop-cta">Ask about coaching</a>
+          </div>
+
+        </div>
+
+        <h3 class="why-title">What I&rsquo;ll show you from my own work</h3>
+        <div class="audience-grid">
+
+          <div class="card audience-card">
+            <div class="audience-icon" aria-hidden="true">&#129504;</div>
+            <h3>AI that remembers your business</h3>
+            <p>I ask Claude about a conversation from months ago, or something I forgot entirely, and get the answer with the date. It&rsquo;s become my second memory.</p>
+          </div>
+
+          <div class="card audience-card">
+            <div class="audience-icon" aria-hidden="true">&#128736;</div>
+            <h3>From idea to working project</h3>
+            <p>I talk a project through with AI from the first idea to a working result, tracked in free tools like GitHub and Jira. You don&rsquo;t need to be a programmer.</p>
+          </div>
+
+          <div class="card audience-card">
+            <div class="audience-icon" aria-hidden="true">&#128161;</div>
+            <h3>Real lessons, including what didn&rsquo;t work</h3>
+            <p>I&rsquo;ll share the mistakes too, and what they cost me, so you can skip them.</p>
+          </div>
+
+        </div>
+
+        <div class="workshops-signup">
+          <p>Workshop dates and venue will be announced soon.</p>
+          <a href="mailto:workshops@aspireconsultingpartners.com?subject=Notify%20me%20about%20the%20next%20AI%20workshop" class="btn btn-primary">Notify me</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== Who I Work With ========== -->
-    <section class="section section-dark">
+    <section class="section services-bg">
       <div class="container">
         <h2 class="section-title">Who I Work With</h2>
         <p class="section-subtitle">I specialize in helping businesses that value practical solutions over flashy promises. No technical background needed &mdash; just a willingness to learn and grow.</p>
@@ -868,9 +973,9 @@
             <div class="project-card-body">
               <div class="project-card-header">
                 <h3>AI Education Programs</h3>
-                <span class="badge badge-planning">Planning</span>
+                <span class="badge badge-active">Now booking</span>
               </div>
-              <p>Workshops and training to help teams understand and adopt AI effectively</p>
+              <p>Free Lunch &rsquo;n Learn talks and hands-on workshops for Sarasota-area businesses. <a href="#workshops">See the workshops &rarr;</a></p>
             </div>
           </div>
 
@@ -937,7 +1042,7 @@
       <p class="footer-contact">
         <a href="mailto:info@aspireconsultingpartners.com">info@aspireconsultingpartners.com</a>
         <span class="footer-sep">|</span>
-        <a href="tel:+12818839343">281-883-9343</a>
+        <a href="tel:+19413453750">941-345-3750</a>
       </p>
       <p>Sarasota, Florida</p>
     </div>
